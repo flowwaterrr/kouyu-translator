@@ -103,7 +103,7 @@ node skills/kouyu-translator/scripts/kouyu.js "畫面一卡一卡的，他直接
 
 ## 授權
 
-MIT。隨便用、隨便改、隨便商用，保留授權聲明即可。
+MIT
 
 ## 貢獻
 
