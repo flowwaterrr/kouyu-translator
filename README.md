@@ -91,7 +91,7 @@ node skills/kouyu-translator/scripts/kouyu.js "畫面一卡一卡的，他直接
 
 英文圈最近在玩一個梗：主播 xQc 說自己需要一個「翻譯機」，把他的亂說話翻成 AI 聽得懂的術語。英文版已經有人做了，但它的觸發詞和詞表全是英文的（bro、chat、the guy），中文丟進去基本啞火。
 
-中文用戶指揮 AI 做東西，天天就是這麼說話的。這個 skill 就是把那個想法做成中文版——不是把英文說明書翻成中文，是換掉整套觸發詞、詞表和規矩。靈感來自英文版 [VedSoni-dev/XQCtranslator](https://github.com/VedSoni-dev/XQCtranslator)，謝謝它先做了英文的。
+中文用戶指揮 AI 做東西，天天就是這麼說話的。這個 skill 就是把那個想法做成中文版——不是把英文說明書翻成中文，是換掉整套觸發詞、詞表和規矩。
 
 改進的地方：
 
