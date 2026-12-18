@@ -41,14 +41,18 @@ AI 先翻成：
 
 ## 安裝
 
-Claude Code（插件，最簡單）：
+所有 AI 都適用。skill 本體就是一份 `SKILL.md` 文字，任何 AI 讀了都能照規矩做：
+
+- **最簡單**：把 `skills/kouyu-translator/SKILL.md` 的內容貼給你的 AI，說「以後照這個規矩聽我說話」。
+- **支援 skill 目錄的 agent**：把 `skills/kouyu-translator/` 整個資料夾放進它讀 skill 的目錄。
+- **支援插件市場的 agent**：
 
 ```
 /plugin marketplace add flowwaterrr/kouyu-translator
 /plugin install kouyu-translator@kouyu-translator
 ```
 
-Claude Code + Codex（複製 skill）：
+- **用安裝腳本複製 skill**：
 
 ```bash
 git clone https://github.com/flowwaterrr/kouyu-translator.git
@@ -59,8 +63,6 @@ cd kouyu-translator
 ```powershell
 .\install.ps1       # Windows PowerShell
 ```
-
-其他支援 `SKILL.md` 的 agent：把 `skills/kouyu-translator/` 整個資料夾放進它讀 skill 的目錄即可。
 
 裝好之後不用打指令，照平時說話就行。想強制觸發就說「翻譯一下」或「幫我捋捋」。
 
